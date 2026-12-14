@@ -1,2 +1,5 @@
 simontaranto.com
 *swp
+
+# Wrangler local state
+.wrangler/
